@@ -4,7 +4,7 @@ ARG IMAGE_VERSION=1.0.1
 FROM alpine/git:2.54.1 AS source
 RUN git clone https://github.com/moechs/dn42regsrv.git /source
 
-FROM golang:1.27.4 AS builder
+FROM golang:1.27.5 AS builder
 ARG IMAGE_VERSION
 COPY --from=source /source /source
 WORKDIR /source
