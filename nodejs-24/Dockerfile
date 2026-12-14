@@ -1,7 +1,7 @@
 ARG IMAGE_NAME=moechs/node
-ARG IMAGE_VERSION=24.22.3
+ARG IMAGE_VERSION=24.24.0
 
-FROM node:24.22.3
+FROM node:24.24.0
 
 RUN apt-get update \
     && apt-get install -y --no-install-recommends \
