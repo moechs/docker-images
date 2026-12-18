@@ -1,7 +1,7 @@
 ARG IMAGE_NAME=moechs/node
-ARG IMAGE_VERSION=26.15.0
+ARG IMAGE_VERSION=26.15.1
 
-FROM node:26.15.0-trixie
+FROM node:26.15.1-trixie
 
 RUN apt-get update \
     && apt-get install -y --no-install-recommends \
