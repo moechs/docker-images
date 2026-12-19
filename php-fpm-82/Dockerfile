@@ -1,7 +1,7 @@
 ARG IMAGE_NAME=moechs/php-fpm
-ARG IMAGE_VERSION=8.2.36
+ARG IMAGE_VERSION=8.2.37
 
-FROM frugan/php:8.2.36-fpm
+FROM frugan/php:8.2.37-fpm
 
 COPY php/conf.d/ /usr/local/etc/php/conf.d/
 COPY php/www.conf /usr/local/etc/php-fpm.d/www.conf
