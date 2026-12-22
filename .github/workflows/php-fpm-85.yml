@@ -1,0 +1,23 @@
+name: php-fpm-85
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - php-fpm-85/**
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    uses: ./.github/workflows/docker-build.yml
+    secrets: inherit
+    with:
+      context: php-fpm-85
